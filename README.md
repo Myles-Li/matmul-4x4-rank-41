@@ -1,5 +1,7 @@
 # Four-by-four matrix multiplication
 
+[简体中文](README.zh.md) | **English**
+
 **A lower bound of 41 for exact bilinear rank**  
 Research draft for independent review · December 2026
 
