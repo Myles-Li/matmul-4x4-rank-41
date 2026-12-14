@@ -1,0 +1,62 @@
+{
+  "repository": "Justus42/matmul-rank-n2m",
+  "commit": "a1e0deb6d5ef38032d64c5b3813ec7a96a49ace0",
+  "upstream_module_count": 30,
+  "upstream_source_bytes": 612475,
+  "theorem": "MatMulRank.rank_four_two_four_ge_26",
+  "source_sha256": {
+    "MatMulRank.Definitions": "98eb2347b1c741c3683414fc0eb24547b3e1f6335901cecc1087cdbae656bb44",
+    "MatMulRank.Solution": "f6547d4cec1aa7bf25b7a4779d8fad3aeb0e6df8731fb34503ad107c6ab61d3c",
+    "YangBounds.Basic": "f8a0e4be6d007c21498e1ffe8ae2fb93e2f046500905696253486e74766fb5d5",
+    "YangBounds.Bruecke444": "f37bbf230baf60298645ce1aadc790afbf23871db58838ed4d6e701eb8a3c0ef",
+    "YangBounds.CeilBound": "1f825ddb9757136bf03d7deb34b2d490faea049d532d95a2c0256663fbf8a77e",
+    "YangBounds.Endsatz444": "d4a8a28af182fa10ca0e18c38740b65b7fbb217d461795ca4079ac823704db05",
+    "YangBounds.Gleich444": "413557ff19af9bdbda2d2ec67aa53044a5d949f99398e671d61cf915ebbee573",
+    "YangBounds.Lemma13Prime": "a3587b45307d8fc6bd677373ee8ae56c3be02a467c1bd037e690c059a9094d4a",
+    "YangBounds.LemmaK444": "e587ebf97d24f02092a2961648515505f5bfde14636c1d669732d0e2bc3fb666",
+    "YangBounds.LemmaP444": "c6efd6ff7fd0b8bb4235d69180ffbbe7a2eafca998b9ae5b8d1fe40a83b0b841",
+    "YangBounds.LemmaZ444": "62e90b393a624a48aeb2d395083ddc06bb47e0822965b550d71faf99614b0501",
+    "YangBounds.SatzA444": "5db1594ed8c47702a95b78e3fb59a15adc8e6774016679f5eb04feb1730e70c8",
+    "YangBounds.SatzB444": "d1bf6302be54604986f7a2ec0ae90f632a2c98da29d63f03ecf02ff9adf4f1d8",
+    "YangBounds.SatzB444Final": "e68385e9abc0e8ec2f7d12330dd036f2856ca0941166caea685b534e1ea4f055",
+    "YangBounds.SatzB444Poly": "bc5c01e89f04875e7686f848d8883b0f493b7bb7a3ef2f16c46148905bba7f06",
+    "YangBounds.SatzC444Generisch": "767c58b255a688afe965af9f5a09239c2905d5dd76a6cb9b472bb9485b4cd958",
+    "YangBounds.SatzC444Kern": "b1a7801269cb9f3123b77971acb1e38f7fe32d53700a841f22e38a57a633943d",
+    "YangBounds.SatzE444": "1eea510f0ba66cfa8fbdf7facbc78d836a9133f862e20293205d675f536f4d5e",
+    "YangBounds.SatzE444Buendel": "79606f7047deffac1ef71a48d5597300d7b3d89f363928b84e747149ea0f5558",
+    "YangBounds.SatzF444": "39a60e93134d6d1dfc1d6b4b68aa667ed1005bc50b98248dd379c67798ac2782",
+    "YangBounds.Statements": "8ee5578cbea3b3f1c1a21da8ba77d6521af5be42823d062eabbf399efca5d1a4",
+    "YangBounds.Transponiert444": "ae7f748783dc7440412e6feae98ab31b3daebfb8ba9c1de2b910f25d4d94dd9a",
+    "YangBounds.Upper3x2x6": "1a8764c09690a2e0f71ee4dcc90f2eadf90dc0db3cf0b2ed79bcd3ce60c6717a",
+    "YangBounds.Upper4x2x4": "495f546de40292839a76f3f07e05489828faca53c8143968fa59019c13190a3d",
+    "YangBounds.YangN3": "d80ded126a3d228805af2d55ab0dc844b577ac30911a577d795c26e30f184f64",
+    "YangBounds.YangN3Teil1": "c240a40a5607579aea57f0fcde5b2a081ae6e99295202ec95b1ac206f9a9ea23",
+    "YangBounds.YangN3Teil2": "2b12d5711f9d86c51bca144724b527d49ee3fb36a1fc3b86b7beaab20764ea89",
+    "YangBounds.YangN3Teil3": "af0e5cda084259b5cd6897fbe81b6ac770dc31a5f229da96e7a7e8d77ac2dfce",
+    "YangBounds.YangN4Haupt": "1ba1d8285cf7e7c0e9afcf1dcaab173db9a9abebb908f8dad30d95b1a048c8c9",
+    "YangBounds.YangN4Lemma13": "e66222f2f705702a3ae811a95bba272f3ea30fddd83e8987328a7566a6295e8c"
+  },
+  "scope": "Extract from two previous successful Lean runs on the pinned rectangular theorem. No formal certification of the four-by-four profile exclusion.",
+  "replays": [
+    {
+      "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "exit_code": 0,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "exit_code": 0,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Exclusion of the six-dimensional coefficient space
+
+**Theorem.** In the complex length-forty setup of [the simultaneous system](universal-system.md) with four inputs and four paired rows and simultaneous kernel dimension twelve, $\dim\mathcal S=5$.
+
+By [the two-projection reduction](two-projections.md), it suffices to exclude $s=6$, in which case the coefficient space is embedded in $K\otimes G$, with $\dim G=2$, and the functions of interest are ten symmetric tensors in $\operatorname{Sym}^2 K\otimes G$.
+
+1. The [vertical fiber argument](vertical-fiber.md) rules out an entire line of pure tensors at a fixed column. It uses the physical table and a mixed tensor forced by the dimension of the projection off that column. Hence the [pure scheme](twelve.md) is finite of length twelve. The [local row lemma](socle-rows.md) works on its local factors, including all multiplicities.
+2. The two defining equations of $\mathcal S$ give a pair of forms on $K$ at each point of $\mathbf P G$. If they remain independent everywhere, the [projection-curve argument](../extensions/projection-curve.md) gives a contradiction. It counts common zeros of the six-row minors, including at nonreduced fibers, and excludes the two possible plane bundles when the physical lift fails to be injective.
+3. If the equations become dependent anywhere, [interpolation on the seven-space](../extensions/horizontal.md) gives a hyperplane $K_1=\ker\kappa$, a seven-space $\mathcal T_h$, and a fixed set $I$ supporting its words. The common kernel of the first reads on $I$ inside $L$ lies in $O\otimes\kappa$ and has dimension at least two. For every general plane $D\subset K_1$, §3 of that argument gives at least two independent words with physical lifts supported on $D$. Every nonzero combination has full combined column space $D$. Their joint support is $I$, since the interpolated word through a general center lies among them and has that support for general $D$. The [two-word bound](two-words.md) now gives dimension at most one for the same common kernel.
+
+This treats all parameters, including repeated rank drops. The remaining $s=5$ case has a hyperplane of symmetric four-by-four matrices and a single additional column. The theorem by itself does not rule out a forty-term formula.

@@ -1,0 +1,85 @@
+# A simultaneous test on four first inputs
+
+Continue with the [radial notation](radial.md). Assume $r=e=3,\ f\ge7$. We give a rank test and show it is inconsistent with
+
+$$
+m\le37,\qquad \dim G^+\ge12 .                   \tag{13}
+$$
+
+We include the equality criterion at $m=38$ for later use. This proof works in both orientations.
+
+## 1. One row map and its chains
+
+The paired rows are the graph of a map $L_1:H\to R$, so $B_p$ is obtained by applying it to the rows of $B$. For each nonzero $h\in H$ some nonzero $z h^t$ belongs to $F$, since $F$ has codimension at most two in $Y\otimes H$. The eigenword test shows that $L_1-\mu\operatorname{incl}$ is injective for every $\mu$. We can take a basis $h_0,\ldots,h_3$ of $R$ with $h_0,h_1,h_2$ spanning $H$ and $L_1 h_i=h_{i+1}$ for $0\le i<3$. Indeed $\{h\in H:L_1h\in H\}$ has dimension two, since otherwise $L_1$ preserves $H$. In that two-space choose a nonzero vector whose image is again in the two-space, a single linear condition. Its four successive vectors must be independent, since a first dependence would give a nonzero invariant subspace in $H$.
+
+Define
+
+$$
+\mathcal H=\{C:p^t C h_i=x^t C h_{i+1},\ 0\le i<3\}.
+$$
+
+These three independent equations give $\dim\mathcal H=13$. By radial exchange every $C\in G^+$ has $C_p h_i=C h_{i+1}$ for $0\le i<3$, and $p^t C=x^tC_p$. Therefore both $C,C_p$ lie in $\mathcal H$. Identifying tests with their words via $w$, the domain in $\mathcal H$ of the partial shift $T$ is exactly $G^+$.
+
+Let $U_*$ be the largest $T$-invariant subspace of $\mathcal H$. It has a basis of eigenvectors since it is invariant under the polynomial projections onto the groups of equal diagonal value. In the ambient quotient by $U_*$ define
+
+$$
+H_j=\{w:w,Tw,\ldots,T^j w\in\mathcal H/U_*\},\qquad b_j=\dim H_j .
+$$
+
+These spaces eventually vanish, since stabilization would produce a larger invariant space. For each $j\ge0$ take a complement of $H_{j+1}+TH_{j+1}$ in $H_j$. Each basis vector of the complement starts a chain of $j+1$ successive vectors. Since $H_{j+1}\cap TH_{j+1}=TH_{j+2}$, the number of starts at level $j$ is $b_j-2b_{j+1}+b_{j+2}$. Descending induction shows that the chains span, and their total length telescopes to $b_0$, so they are a basis. The number of chains is $b_0-b_1=13-\dim G^+$. Lifting starts to $\mathcal H$ recovers actual successive chains, since $U_*\subset\mathcal H$.
+
+Retain the eigenvectors and all chains of length at least four. Let $r_*$ be the dimension retained. Under (13) at most one finite chain occurs, so $r_*\ge10$ without any bound on the number of eigenvectors.
+
+## 2. A rank of at least $4r_*-2$
+
+For each retained chain of length $l$, write its successive physical matrices as $C_j,\ 0\le j<l$. For a retained eigenvector use $l=4,\ C_j=\mu^j C_0$. Combine four unrestricted first inputs $M_0,\ldots,M_3$ by collecting all the outputs
+
+$$
+\sum_{j=0}^3 M_j^t C_{s+j},\qquad
+                       0\le s\le l-4,\quad\text{all retained chains}.
+$$
+
+The rank is $4r_*$. Indeed fix a common column index of the first matrices and test the corresponding output row on $h_i$, $0\le i\le3$. The four vectors in this linear functional are $C_{s+j}h_i=C_{s+i}h_j$ for $0\le j\le3$. This follows by repeated application of the shift relation inside the four-by-four window. These are the flattened rows corresponding to precisely the retained physical matrices. The four first-column indices use independent variables.
+
+After restriction to $L^4$ the map factors through just $m$ intermediate values
+
+$$
+\sum_{j=0}^3\mu_i^j a_i(M_j)
+                   \qquad(\mu_i=T_{ii},\ 1\le i\le m).
+$$
+
+This results from the word identity for successors, followed by the second-slot synthesis $V^t$. The rank on $L^4$ is $4r_*-8+b$, where $b$ is the rank of the eight pencil constraints on the unrestricted kernel. The kernel contains, for $j=0,1,2$ and arbitrary $v\in K^*$, the configurations
+
+$$
+M_j=p v^t,\quad M_{j+1}=-x v^t,\quad
+                           M_k=0\ (k\ne j,j+1).
+$$
+
+Indeed this is precisely a defining equation of $\mathcal H$ on each retained flattened row.
+
+In binary forms, put
+
+$$
+V_0=\{((s p-t x)^t A v,(s p-t x)^t N v):v\in K^*\}.
+$$
+
+The constraint images of these configurations span $S_2 V_0$, with $S_2$ all binary quadrics, since each consecutive pair of positions supplies one monomial shift. Two generators of $V_0$ are independent over the rational function field by the independence of $A^t x,N^t x$. Their quadratic multiples give at least six dimensions. Hence
+
+$$
+m\ge4r_*-2 .                     \tag{14}
+$$
+
+This contradicts (13).
+
+## 3. Equality at 38
+
+Suppose $m=38,\ r_*\ge10$. Then $r_*=10,\ b=6$, the intermediate map is onto and the synthesis from the 38 coordinates to the collected outputs is injective. We must have $\dim V_0=2$. Otherwise choose three independent elements over the constants, including two independent over the rational function field. Their rational relations are generated by one primitive vector of homogeneous polynomials, obtained by removing the common factors of the signed two-minors. Every polynomial relation is a polynomial multiple, by unique factorization. The primitive degree is at least one by linear independence over the constants, so the space of quadratic relations has dimension at most two. This gives $b\ge9-2=7$.
+
+The kernel $B_0$ of the map $v\mapsto V_0(v)$ in the display defining $V_0$ thus has dimension two and contains $y$. For $v\in B_0$ the kernel configuration starting at $j=0$ lies in $L^4$, so injectivity of synthesis implies
+
+$$
+(p-\mu_i x)^t A_i v=0
+                       \quad\text{for all active }i .
+$$
+
+As $y'$ varies generally in $B_0$, both radial matrices $x(y')^t,p(y')^t$ lie in $L$, with unchanged diagonal ratios since the denominators are nonzero at $y$. Thus every pair $V(B_p)=TV(B)$ satisfies $x(y')^t B_p=p(y')^t B$ for these $y'$. All columns of $F$ lie in $B_0^\perp$, and the row span was three-dimensional. This gives $f\le6$, contradicting the hypothesis. In particular the same exclusion applies at 38 whenever the dimension retained in §1 is at least ten.
