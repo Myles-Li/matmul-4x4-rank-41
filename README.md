@@ -48,3 +48,7 @@ The original list of 18 cases and the shorter list of 15 concern the same questi
 ## Contributions
 
 The author directed the investigation, including the decision to revisit a rational obstruction over the complex numbers. OpenAI's Codex and other OpenAI models contributed to the mathematical arguments, computations, Lean formalization and English manuscript.
+
+## Licenses and citation
+
+The project's original programs and Lean proof sources use the [MIT License](LICENSE). Original manuscript text, documentation, figures and tables use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material retains its own terms, including the catalogue inputs, external libraries and coefficient data. See [scope, exceptions and suggested credit](LICENSING.md) and [sources](SOURCES.md).

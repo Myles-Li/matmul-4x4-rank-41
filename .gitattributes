@@ -5,3 +5,6 @@
 *.pdf binary
 .gitattributes text eol=lf
 SHA256SUMS text eol=lf
+
+LICENSE text eol=lf
+third-party/left-to-solve/*.txt text eol=lf

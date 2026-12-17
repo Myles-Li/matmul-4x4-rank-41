@@ -89,3 +89,9 @@ python -B -X utf8 verify.py
 作者确定了研究方向，并决定在复数域上重新考察有理数域中遇到的障碍。OpenAI 的 Codex 和其他 OpenAI 模型参与了数学论证、计算、Lean 形式化和英文稿撰写。
 
 [参考资料与署名](SOURCES.md)列出了已有构造、相关工作及证明所用的外部结果。证明中用到的下界 26 针对 $4\times 2$ 矩阵与 $2\times 4$ 矩阵相乘的情形，具体依赖见[矩形矩阵乘法引理的来源](proof/rectangles/sources.md)和[两次 Lean 复验记录](proof/rectangles/rank26-evidence.json)。
+
+## 许可与引用
+
+本项目有权授权的原创程序和 Lean 证明源码采用 [MIT 许可](LICENSE)。原创论文、说明文字和图表采用 [知识共享署名 4.0 国际许可（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)。题源、外部库、第三方系数表等保留原有许可和归属。
+
+引用论文或图表时，建议注明项目题名、所用版本及项目链接，附上许可链接，保留适用的署名和声明，并说明所做的修改。复制或分发代码时请按 MIT 条款保留版权和许可声明。详见[适用范围、例外及引用示例](LICENSING.md)和[资料来源](SOURCES.md)。
