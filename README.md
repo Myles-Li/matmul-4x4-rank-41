@@ -23,6 +23,8 @@ The last three numerical profiles lead to a common obstruction. In the formal pr
 
 ## Relation to the Lean proof
 
+> *I need someone to Lean on*
+
 The [formal theorem](lean/Lower41.lean) covers arbitrary complex and rational linear reads and the exact rational coefficient equation in the catalogue. The [guide to the formal proof](proof/formal/README.md) explains the reductions and the final contradiction. The [geometric manuscript](proof/README.md) uses a finite scheme and a separate degree calculation on a curve. Its distinctive steps remain subject to independent review. See the [comparison](lean/Arguments.md).
 
 The [48-product construction of Dumas, Pernet and Sedoglavic](https://arxiv.org/abs/2506.13242) supplies the upper bound. The manuscript leaves open both the attainability of 41 and the [original question of 47 rational products](https://lefttosolve.com/p/aist-rank-4x4-matrix-multiplication-char0). It makes no claim about border rank or priority.
